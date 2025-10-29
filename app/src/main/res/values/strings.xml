@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">HealthAssistant</string>
+
+    <!-- 为新的底部导航栏添加标题 -->
+    <string name="title_home">首页</string>
+    <string name="title_records">生活记录</string>
+    <string name="title_assistant">小助手</string>
+    <string name="title_me">我的</string>
+
+    <!-- 你可以为新的Fragment添加占位符文本 -->
+    <string name="hello_home_fragment">这里是首页</string>
+    <string name="hello_records_fragment">这里是生活记录</string>
+    <string name="hello_assistant_fragment">这里是小助手</string>
+    <string name="hello_me_fragment">这里是我的</string>
+    <string name="no_favorites">没有收藏内容</string>
+    <string name="no_favorites_yet">还没有收藏任何内容哦</string>
+    <string name="go_and_find_some">去首页发现一些感兴趣的文章吧</string>
+</resources>
